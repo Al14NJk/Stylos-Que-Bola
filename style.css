@@ -1,0 +1,385 @@
+*{
+box-sizing: border-box;
+margin:0;
+padding:0;
+}
+
+/* Fondo */
+body{
+font-family: Arial, Helvetica, sans-serif;
+background-color:#f4f6f9;
+padding:10px;
+}
+
+/* Header */
+.header{
+padding:40px;
+text-align:center;
+background: linear-gradient(90deg,#e4d01c,#f7e733);
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* Menu */
+.topnav{
+display:flex;
+justify-content:center;
+background-color:#1f2020;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.topnav a{
+color:white;
+padding:14px 20px;
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+}
+
+.topnav a:hover{
+background-color:#e4d01c;
+color:black;
+border-radius:6px;
+}
+
+/* Columnas */
+.leftcolumn{
+float:left;
+width:75%;
+}
+
+.rightcolumn{
+float:left;
+width:25%;
+padding-left:20px;
+}
+
+.row::after{
+content:"";
+display:table;
+clear:both;
+}
+
+/* Tarjetas */
+.card{
+background:white;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+box-shadow:0px 4px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* Contenedor de imagen */
+.img,
+.img2,
+.img3,
+.img4,
+.img5,
+.img6{
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+border-radius:10px;
+}
+
+/* Tamaños */
+.img{ height:400px; }
+.img2{ height:400px; }
+.img3{ height:370px; }
+.img4{ height:110px; }
+.img5{ height:110px; }
+.img6{ height:110px; }
+
+/* Imagen real */
+.img img,
+.img2 img,
+.img3 img,
+.img4 img,
+.img5 img,
+.img6 img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* Redes */
+.btn{
+display:inline-block;
+background:#e4d01c;
+color:black;
+padding:10px 18px;
+margin:5px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:black;
+color:white;
+}
+
+/* Footer */
+.footer{
+padding:20px;
+text-align:center;
+background:#f6fad3;
+margin-top:20px;
+border-radius:10px;
+}
+
+/* Responsive */
+@media screen and (max-width:800px){
+
+.leftcolumn,.rightcolumn{
+width:100%;
+padding:0;
+}
+
+.topnav{
+flex-direction:column;
+}
+
+.topnav a{
+text-align:center;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+
+}
+
+.catalogo{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+margin-top:30px;
+}
+
+.producto{
+background:white;
+width:250px;
+padding:15px;
+border-radius:10px;
+box-shadow:0px 4px 15px rgba(0,0,0,0.15);
+text-align:center;
+transition:0.3s;
+}
+
+.producto:hover{
+transform:scale(1.05);
+}
+
+.producto img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.catalogo{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.producto{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.15);
+padding:15px;
+text-align:center;
+transition:0.3s;
+}
+
+.producto:hover{
+transform:translateY(-5px);
+}
+
+.producto img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* Imagen grande */
+
+.modal{
+display:none;
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+text-align:center;
+padding-top:60px;
+z-index:1000;
+}
+
+.modal img{
+max-width:80%;
+max-height:80%;
+border-radius:10px;
+}
+
+.cerrar{
+position:absolute;
+top:20px;
+right:40px;
+font-size:40px;
+color:white;
+cursor:pointer;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.mueble{
+text-align:center;
+}
+
+.mueble img{
+width:100%;
+height:auto;
+border-radius:10px;
+cursor:pointer;
+transition:transform 0.3s;
+}
+
+.mueble img:hover{
+transform:scale(1.05);
+}
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.85);
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.modal img{
+max-width:100%;
+max-height:90%;
+border-radius:10px;
+}
+
+@media (max-width:600px){
+
+.header h1{
+font-size:28px;
+}
+
+.topnav a{
+display:block;
+text-align:center;
+padding:12px;
+}
+
+}
+/* GALERIA DE MUEBLES */
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+padding:20px;
+}
+
+.mueble{
+text-align:center;
+}
+
+.mueble img{
+width:100%;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.mueble img:hover{
+transform:scale(1.05);
+}
+
+
+/* IMAGEN GRANDE */
+
+.modal{
+display:none;
+position:fixed;
+z-index:1000;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+justify-content:center;
+align-items:center;
+}
+
+.modal img{
+max-width:90%;
+max-height:90%;
+border-radius:10px;
+animation:zoom 0.3s;
+}
+
+@keyframes zoom{
+from{transform:scale(0.7);}
+to{transform:scale(1);}
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:30px;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+}
+.producto{
+transition:0.3s;
+}
+
+.producto:hover{
+transform:scale(1.05);
+}
+.producto img{
+width:100%;
+border-radius:10px;
+transition:0.3s;
+}
+
+.producto:hover img{
+transform:scale(1.05);
+}

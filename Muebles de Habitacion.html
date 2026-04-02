@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muebles | Stylos Qué Bolá</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+<h1>Stylos Qué Bolá</h1>
+<h4>Muebles para su hogar</h4>
+</div>
+
+<div class="topnav">
+<a href="index.html">Inicio</a>
+<a href="Muebles.html">Muebles</a>
+<a href="Cocinas.html">Cocinas</a>
+<a href="Muebles de Habitacion.html">Habitación</a>
+<a href="Correo.html">Correo</a>
+</div>
+
+
+<div class="catalogo">
+
+<div class="producto">
+<img src="Imagenes/Closet 1.jpg" onclick="abrirImagen(this.src)">
+<h3>Mueble para sala</h3>
+<p>Diseño moderno hecho a medida con materiales de alta calidad.</p>
+</div>
+
+<div class="producto">
+<img src="Imagenes/Cocina3 .jpg" onclick="abrirImagen(this.src)">
+<h3>Mueble para TV</h3>
+<p>Ideal para decorar la sala con estilo y funcionalidad.</p>
+</div>
+
+<div class="producto">
+<img src="Imagenes/fabricacion-muebles-madera.jpeg" onclick="abrirImagen(this.src)">
+<h3>Mueble decorativo</h3>
+<p>Perfecto para organizar y decorar espacios del hogar.</p>
+</div>
+
+<div class="producto">
+<img src="Imagenes/Muebleeeee 11.jpg" onclick="abrirImagen(this.src)">
+<h3>Mueble de madera</h3>
+<p>Fabricado con madera resistente y acabado elegante.</p>
+</div>
+
+</div>
+
+
+<div class="footer">
+<h2>Stylos Qué Bolá©</h2>
+</div>
+
+
+<div id="modal" class="modal">
+<span class="cerrar" onclick="cerrarImagen()">×</span>
+<img id="imagenGrande">
+</div>
+
+
+<script>
+
+function abrirImagen(src){
+document.getElementById("modal").style.display="block";
+document.getElementById("imagenGrande").src=src;
+}
+
+function cerrarImagen(){
+document.getElementById("modal").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
